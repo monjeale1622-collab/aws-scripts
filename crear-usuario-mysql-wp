@@ -1,0 +1,4 @@
+# permisos usuario WordPress:
+CREATE USER 'wordpress'@'%' IDENTIFIED BY 'Patata12';
+GRANT ALL PRIVILEGES ON wordpress.* TO 'wordpress'@'%';
+FLUSH PRIVILEGES;
